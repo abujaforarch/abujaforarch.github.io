@@ -16,7 +16,12 @@ jobs:
           unzip -o JAFOR_ARCHITECTURE_GITHUB.zip
           if [ ! -f index.html ]; then
             top=$(ls -d */ | head -n 1)
-            if [ -f "$top/index.html" ]; then mv "$top"* .; rmdir "$top"; fi
+            if [ -f "$top/index.html" ]; then
+              shopt -s dotglob
+              mv "$top"/* .
+              rm -f README-GITHUB.txt
+              rmdir "$top"
+            fi
           fi
           ls -la
           test -f index.html
