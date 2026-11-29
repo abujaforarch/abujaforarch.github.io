@@ -1,0 +1,35 @@
+name: Unzip portfolio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'JAFOR_ARCHITECTURE_GITHUB.zip'
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract portfolio files
+        run: |
+          unzip -o JAFOR_ARCHITECTURE_GITHUB.zip
+          if [ ! -f index.html ]; then
+            top=$(ls -d */ | head -n 1)
+            if [ -f "$top/index.html" ]; then mv "$top"* .; rmdir "$top"; fi
+          fi
+          ls -la
+          test -f index.html
+          test ! -e admin.html
+          test ! -e admin.js
+          test ! -e admin.css
+          rm JAFOR_ARCHITECTURE_GITHUB.zip
+          rm -rf .github
+      - name: Commit extracted files
+        run: |
+          git config user.name "abujaforarch69-ux"
+          git config user.email "abu.jafor.arch.06.09@gmail.com"
+          git add -A
+          git status --short
+          git commit -m "Publish portfolio files from zip"
+          git push
