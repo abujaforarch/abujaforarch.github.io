@@ -1,0 +1,324 @@
+[
+  {
+    "slug": "gopalganj-tod",
+    "title": "Gopalganj Transit-Oriented Development",
+    "category": "academic",
+    "typeLabel": "ACADEMIC PROJECT",
+    "year": "",
+    "location": "Gopalganj Sadar, Bangladesh",
+    "role": "Academic project",
+    "status": "Academic proposal",
+    "shortDescription": "An urban design investigation exploring transit access, pedestrian connectivity and the quality of the public realm in Gopalganj.",
+    "artClass": "art-tod",
+    "blocks": [
+      {
+        "type": "heading",
+        "eyebrow": "01 / PROJECT OVERVIEW",
+        "title": "Reconsidering everyday movement and public space."
+      },
+      {
+        "type": "text",
+        "title": "Project Overview",
+        "paragraphs": [
+          "This academic project examines Transit-Oriented Development opportunities in Gopalganj Sadar. It considers how transit access, walkability and connected public spaces can support a more people-oriented urban environment.",
+          "The study considers three identified nodes: Ghonapara, Bedgram and Police Line. The project explores pedestrian, cycling, easy-bike and bus-stop interventions as part of a wider urban design approach."
+        ]
+      },
+      {
+        "type": "heading",
+        "eyebrow": "02 / CONTEXT & RESEARCH",
+        "title": "Understanding the challenges on the ground."
+      },
+      {
+        "type": "text",
+        "title": "Observed Issues",
+        "paragraphs": [
+          "Post-road-upgrade interviews highlighted concerns including fear when crossing roads, missing or poor-quality footpaths and difficulties associated with inaccessible footbridges.",
+          "These observations informed the project's focus on safer crossings, continuous pedestrian routes and more legible access to public transport."
+        ]
+      },
+      {
+        "type": "heading",
+        "eyebrow": "03 / DESIGN DIRECTION",
+        "title": "A connected, accessible and people-oriented network."
+      },
+      {
+        "type": "text",
+        "title": "Design Approach",
+        "paragraphs": [
+          "The proposal investigates pedestrian and cycling connections, easy-bike and bus-stop arrangements, and supporting transit facilities such as ticket-counter spaces.",
+          "The project is structured around transit access, walkability, connectivity and the quality of the public realm. Detailed drawings, maps, diagrams and presentation photographs can be added as individual story blocks."
+        ]
+      },
+      {
+        "type": "facts",
+        "title": "Project information",
+        "items": [
+          {
+            "label": "Project type",
+            "value": "Transit-Oriented Development"
+          },
+          {
+            "label": "Study area",
+            "value": "Gopalganj Sadar"
+          },
+          {
+            "label": "Focus nodes",
+            "value": "Ghonapara · Bedgram · Police Line"
+          },
+          {
+            "label": "Presentation",
+            "value": "Academic urban design proposal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "comparative-housing-research",
+    "title": "Comparative Housing Standards",
+    "category": "academic",
+    "typeLabel": "ACADEMIC PROJECT",
+    "location": "Khulna, Bangladesh / Comparative case studies",
+    "role": "Research and comparative analysis",
+    "status": "Ongoing research",
+    "shortDescription": "A comparative investigation of housing precedents through social, spatial, economic, governance and built-form criteria.",
+    "artClass": "art-housing",
+    "blocks": [
+      {
+        "type": "heading",
+        "eyebrow": "01 / RESEARCH OVERVIEW",
+        "title": "Reading housing beyond the dwelling unit."
+      },
+      {
+        "type": "text",
+        "title": "Research Overview",
+        "paragraphs": [
+          "This research compares selected housing projects and standards through a set of social, spatial, economic, institutional and physical criteria.",
+          "The comparative framework includes acceptability, adaptability, spatial justice, governance and delivery, affordability, tenure security, habitability, regulatory flexibility, service availability, usability, location and construction."
+        ]
+      },
+      {
+        "type": "heading",
+        "eyebrow": "02 / COMPARATIVE FRAMEWORK",
+        "title": "Multiple dimensions of housing quality."
+      },
+      {
+        "type": "text",
+        "title": "Analytical Lenses",
+        "paragraphs": [
+          "The study considers how housing projects respond to socio-cultural needs, incremental change, affordability and financial viability, land and tenure arrangements, health, services and accessibility.",
+          "Case studies include Belapur Housing, Chandigarh Housing, Bhashantek Rehabilitation Project, KAFCO Housing, Aranya Housing, CIDCO Housing, SOMA Residence and Khurushkul Asrayan Prokolpo. Individual case-study findings and supporting references can be added as separate sections."
+        ]
+      },
+      {
+        "type": "facts",
+        "title": "Research information",
+        "items": [
+          {
+            "label": "Research type",
+            "value": "Comparative housing study"
+          },
+          {
+            "label": "Focus",
+            "value": "Housing standards and quality"
+          },
+          {
+            "label": "Method",
+            "value": "Multi-criteria case-study comparison"
+          },
+          {
+            "label": "Status",
+            "value": "Ongoing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ulpur-zamindar-bari-hia",
+    "title": "Ulpur Zamindar Bari",
+    "category": "academic",
+    "typeLabel": "ACADEMIC PROJECT",
+    "location": "Ulpur, Gopalganj, Bangladesh",
+    "role": "Heritage impact assessment study",
+    "status": "Academic study",
+    "shortDescription": "An academic Heritage Impact Assessment study focused on the historic place and its surrounding context.",
+    "artClass": "art-heritage",
+    "blocks": [
+      {
+        "type": "heading",
+        "eyebrow": "01 / PROJECT OVERVIEW",
+        "title": "Understanding heritage and its setting."
+      },
+      {
+        "type": "text",
+        "title": "Study Overview",
+        "paragraphs": [
+          "This academic study explores Ulpur Zamindar Bari through a Heritage Impact Assessment perspective.",
+          "The detailed historical documentation, site observations, significance assessment, impact analysis and recommendations can be added as separate content sections when the project material is ready."
+        ]
+      },
+      {
+        "type": "facts",
+        "title": "Study information",
+        "items": [
+          {
+            "label": "Study type",
+            "value": "Heritage Impact Assessment"
+          },
+          {
+            "label": "Place",
+            "value": "Ulpur, Gopalganj"
+          },
+          {
+            "label": "Category",
+            "value": "Academic / Conservation"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "saiful-vai-house",
+    "title": "Modern Two-Storey House — Saiful vai",
+    "category": "professional",
+    "typeLabel": "PROFESSIONAL PROJECT",
+    "year": "",
+    "location": "",
+    "role": "3D visualization (SketchUp + Lumion)",
+    "status": "Professional visualization",
+    "shortDescription": "A modern two-storey house with an arched entrance, curved vault, gold accent wall, blue window frames, stone column and car porch.",
+    "cover": "images/saiful-vai-1.jpg",
+    "coverAlt": "Modern two-storey house — Saiful vai, front render",
+    "blocks": [
+      {
+        "type": "heading",
+        "eyebrow": "01 / PROJECT OVERVIEW",
+        "title": "A modern two-storey house, visualised in 3D."
+      },
+      {
+        "type": "text",
+        "title": "Project Overview",
+        "paragraphs": [
+          "This professional visualization presents a modern two-storey house with an arched entrance, a curved vault, a gold accent wall, blue window frames, a stone column and a car porch.",
+          "The renders were produced in SketchUp and Lumion."
+        ]
+      },
+      {
+        "type": "gallery",
+        "eyebrow": "VISUAL DOCUMENTATION",
+        "title": "Project Gallery",
+        "images": [
+          {
+            "src": "images/saiful-vai-1.jpg",
+            "caption": "Front view",
+            "width": "full",
+            "alt": "Front view"
+          },
+          {
+            "src": "images/saiful-vai-2.jpg",
+            "caption": "Aerial view",
+            "width": "full",
+            "alt": "Aerial view"
+          },
+          {
+            "src": "images/saiful-vai-3.jpg",
+            "caption": "Straight front view",
+            "width": "full",
+            "alt": "Straight front view"
+          }
+        ]
+      },
+      {
+        "type": "facts",
+        "title": "Project information",
+        "items": [
+          {
+            "label": "Project type",
+            "value": "Modern two-storey house"
+          },
+          {
+            "label": "Role",
+            "value": "3D visualization (SketchUp + Lumion)"
+          },
+          {
+            "label": "Status",
+            "value": "Professional visualization"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sujay-dada-apartment",
+    "title": "Five-Storey Apartment Building — Sujay Dada",
+    "category": "professional",
+    "typeLabel": "PROFESSIONAL PROJECT",
+    "year": "",
+    "location": "",
+    "role": "3D visualization (SketchUp + Lumion)",
+    "status": "Professional visualization",
+    "shortDescription": "A 5-6 storey apartment building with brick and grey cladding and balconies with plants.",
+    "cover": "images/sujay-dada-1.jpg",
+    "coverAlt": "Five-storey apartment building — Sujay Dada, straight front view",
+    "blocks": [
+      {
+        "type": "heading",
+        "eyebrow": "01 / PROJECT OVERVIEW",
+        "title": "An apartment building, visualised in 3D."
+      },
+      {
+        "type": "text",
+        "title": "Project Overview",
+        "paragraphs": [
+          "This professional visualization presents a 5-6 storey apartment building with brick and grey cladding and balconies with plants.",
+          "The renders were produced in SketchUp and Lumion."
+        ]
+      },
+      {
+        "type": "gallery",
+        "eyebrow": "VISUAL DOCUMENTATION",
+        "title": "Project Gallery",
+        "images": [
+          {
+            "src": "images/sujay-dada-1.jpg",
+            "caption": "Straight front view",
+            "width": "full",
+            "alt": "Straight front view"
+          },
+          {
+            "src": "images/sujay-dada-2.jpg",
+            "caption": "Corner view",
+            "width": "full",
+            "alt": "Corner view"
+          },
+          {
+            "src": "images/sujay-dada-3.jpg",
+            "caption": "Straight front wide view",
+            "width": "full",
+            "alt": "Straight front wide view"
+          }
+        ]
+      },
+      {
+        "type": "facts",
+        "title": "Project information",
+        "items": [
+          {
+            "label": "Project type",
+            "value": "5-6 storey apartment building"
+          },
+          {
+            "label": "Role",
+            "value": "3D visualization (SketchUp + Lumion)"
+          },
+          {
+            "label": "Status",
+            "value": "Professional visualization"
+          }
+        ]
+      }
+    ]
+  }
+]
