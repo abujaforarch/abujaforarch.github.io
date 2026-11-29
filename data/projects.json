@@ -320,5 +320,51 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "dairy-farm-complex",
+    "title": "Dairy Farm Complex",
+    "category": "professional",
+    "typeLabel": "PROFESSIONAL PROJECT",
+    "year": "",
+    "location": "",
+    "role": "3D visualization (SketchUp + Lumion)",
+    "status": "Professional visualization",
+    "shortDescription": "A dairy farm complex — cow sheds, brick lattice walls, terracotta roofs, and a green courtyard around a pool.",
+    "cover": "images/dairy-farm-1.png",
+    "coverAlt": "Dairy Farm Complex — entrance gate, brick lattice wall",
+    "blocks": [
+      {
+        "type": "heading",
+        "eyebrow": "01 / PROJECT OVERVIEW",
+        "title": "A working dairy farm, visualised in 3D."
+      },
+      {
+        "type": "text",
+        "title": "Project Overview",
+        "paragraphs": [
+          "A dairy farm complex with cow sheds, brick lattice walls for ventilation, terracotta roofs, and a green courtyard around a pool. Modelled in SketchUp and rendered in Lumion.",
+          "The focus was natural light, ventilation through the lattice, and a calm rural setting."
+        ]
+      },
+      {
+        "type": "facts",
+        "title": "Project information",
+        "items": [
+          {
+            "label": "Project type",
+            "value": "Dairy Farm Complex"
+          },
+          {
+            "label": "Role",
+            "value": "3D visualization"
+          },
+          {
+            "label": "Tools",
+            "value": "SketchUp + Lumion"
+          }
+        ]
+      }
+    ]
   }
 ]
