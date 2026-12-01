@@ -366,5 +366,96 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "mr-tamim-house",
+    "title": "Modern Two-Storey House — Mr. Tamim",
+    "category": "professional",
+    "typeLabel": "PROFESSIONAL PROJECT",
+    "year": "",
+    "location": "Kalia, Narail, Bangladesh",
+    "role": "3D visualization",
+    "status": "Professional visualization",
+    "shortDescription": "A modern two-storey house for Mr. Tamim — warm orange accents, natural stone cladding, wooden ceilings and a lattice screen, with a shaded front porch, open balcony and car porch.",
+    "cover": "images/tamim-2.jpg",
+    "coverAlt": "Modern two-storey house — Mr. Tamim, full front view",
+    "blocks": [
+      {
+        "type": "heading",
+        "eyebrow": "01 / PROJECT OVERVIEW",
+        "title": "A modern home that feels warm, not just modern."
+      },
+      {
+        "type": "text",
+        "title": "Project Overview",
+        "paragraphs": [
+          "Every house has a story — this one belongs to Mr. Tamim, in Kalia, Narail, Bangladesh.",
+          "A modern two-storey home with warm orange accents, natural stone cladding, wooden ceilings and a lattice screen catching the light. The shaded front porch, the open balcony and the car porch tucked into the green keep it simple, calm, and honest."
+        ]
+      },
+      {
+        "type": "gallery",
+        "eyebrow": "VISUAL DOCUMENTATION",
+        "title": "Project Gallery",
+        "images": [
+          {
+            "src": "images/tamim-2.jpg",
+            "caption": "Full front view",
+            "width": "full",
+            "alt": "Full front view"
+          },
+          {
+            "src": "images/tamim-1.jpg",
+            "caption": "Front porch close-up",
+            "width": "full",
+            "alt": "Front porch close-up"
+          },
+          {
+            "src": "images/tamim-3.jpg",
+            "caption": "Side angle view",
+            "width": "full",
+            "alt": "Side angle view"
+          },
+          {
+            "src": "images/tamim-4.jpg",
+            "caption": "Entrance close-up",
+            "width": "full",
+            "alt": "Entrance close-up"
+          },
+          {
+            "src": "images/tamim-5.jpg",
+            "caption": "Straight front view",
+            "width": "full",
+            "alt": "Straight front view"
+          }
+        ]
+      },
+      {
+        "type": "facts",
+        "title": "Project information",
+        "items": [
+          {
+            "label": "Project type",
+            "value": "Modern two-storey house"
+          },
+          {
+            "label": "Client",
+            "value": "Mr. Tamim"
+          },
+          {
+            "label": "Location",
+            "value": "Kalia, Narail, Bangladesh"
+          },
+          {
+            "label": "Role",
+            "value": "3D visualization"
+          },
+          {
+            "label": "Status",
+            "value": "Professional visualization"
+          }
+        ]
+      }
+    ]
   }
 ]
